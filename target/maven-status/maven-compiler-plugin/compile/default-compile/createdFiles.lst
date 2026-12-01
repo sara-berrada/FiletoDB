@@ -1,0 +1,6 @@
+com/edi/MalFormedFileException.class
+com/edi/FileReaderService.class
+com/edi/ProduitDao.class
+com/edi/FileProcessor.class
+com/edi/Produit.class
+com/edi/DashboardApp.class

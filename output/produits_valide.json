@@ -1,0 +1,5 @@
+[
+  {"id": 1, "nom": "Clavier", "prix": 199.99, "description": "Clavier mécanique"},
+  {"id": 2, "nom": "Souris", "prix": 89.5, "description": "Souris sans fil"},
+  {"id": 3, "nom": "Écran", "prix": 1499.0, "description": "Écran Full HD"}
+]
